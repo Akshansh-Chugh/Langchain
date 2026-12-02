@@ -1,5 +1,13 @@
+<<<<<<< HEAD
 # Object file
 *.o
 
 # Ada Library Information
 *.ali
+=======
+.env
+.vscode
+__init__.py
+venv
+__pycache__
+>>>>>>> bd530c5 (Langchain.)
